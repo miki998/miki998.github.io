@@ -90,7 +90,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="container-fluid">
     <a class="navbar-brand" href="/">
 <!--         <img src="/favicon.ico" width="30" height="30" style="margin-right:5px" class="d-inline-block align-top" alt=""> -->
-        Michael's Website
+        Michael Chan
     </a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
@@ -134,210 +134,166 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </nav>
 
 
-    <div class="container-fluid">
-      <div class="row">
-        <div id="gridid" class="col-sm-12 col-xs-12">
-  <h2 id="research">Research</h2>
+<main class="container-fluid">
+<h1>Research</h1>
+<p class="lead">My research focuses on the theory of directed graph signal processing/neural networks, network-based statistical methods, and applications in network neuroscience. Here is a non-exhaustive list of my contributions, newest first by the date each appeared online.</p>
 
-<style>
-img{
-  border-radius: 10px;
-}
-.col-md-3 {
-  margin-top:10px;
-  margin-bottom:10px;
-  padding:0px;
-  display:block;
-  overflow:hidden;
-  text-align:center;
-  display: table-cell;
-  background: white;
-  border-radius: 20px;
-  height: auto;
-  <!-- border: 1px solid black; -->
-}
-iframe {
-  margin:0;
-  padding:0;
-  width: 175px;
-  display: inline;
-  vertical-align: middle;
-}
-</style>
-
-<p class="lead">My research focuses on the theory of directed graph signal processing/neural networks, network-based statistical methods, and applications in network neuroscience. Here is a non-exhaustive list of my contributions: </p>
-
-
-<div class="jumbotron">
-  <div class="row align-items-end">
-    <div class="col-md-9 col-sm-12">
-      <h4>Graph Diffusion-Advection Operator for Directed Graph Signal Processing</h4>
-      <p>Building on the well-known link between the undirected graph Laplacian and the diffusion operator, we establish a correspondence between the directed graph Laplacian and the diffusion-advection operator. This perspective opens new avenues for addressing crucial points such as frequency ordering, smoothness definition, and the design of spectral and graph filters. Specifically, we introduce two new orderings of frequencies based on the modulus and argument of the eigenvalues, naturally leading to new definitions of smoothness. Then we present two kernels reflecting diffusive and advective processes, namely the heat and transport kernels, respectively.
-      </p>
-      <ul>
-        <li>Paper: Chan, C. H. M., Cionca, A., Škultéty, V. & Van De Ville, D. . Submitted to IEEE Transactions on Signal and Information Processing over Networks (2026).</li>
-      </ul>
-<!--     <div class="col-md-3 col-sm-12" style="background-color:transparent;">
-      <iframe src="https://player.vimeo.com/video/455888052?autoplay=1&amp;loop=1&amp;autopause=0&amp;muted=1&amp;quality=240p&amp;background=1" height="182px" frameborder="0" allow="autoplay"></iframe>
-    </div> -->
+<div class="cards">
+<article class="jumbotron">
+  <div class="figure figure-icon" aria-hidden="true"><i class="fa fa-wave-square"></i></div>
+  <div class="card-text">
+    <p class="date">In preparation</p>
+    <h3>Connectome-Based Estimation of Direct Neural Delays from Cortico-Cortical Evoked Potentials in Human Brain</h3>
+    <p class="meta">Chan, C. H. M., Cionca, A., Jedynak, M., Alemán-Gómez, Y., Spencer, A. P. C., Asadi, S., Jelescu, I., David, O., Vulliémoz, S., Hagmann, P. &amp; Van De Ville, D.</p>
+    <p>Signals recorded between brain regions mix direct and indirect interactions. We introduce a regression model that separates the two to identify direct communication and map effective connectivity.</p>
   </div>
-</div>
-</div>
+</article>
 
-<div class="jumbotron">
-  <div class="row align-items-end">
-    <div class="col-md-9 col-sm-12">
-      <h4>Connectome based estimation of direct neural delays from cortico-cortical evoked potentials in human brain</h4>
-      <p>Brain network neuroimaging studies the brain as a system of connected regions. While most methods look at undirected connections, newer techniques can capture directional activity. However, these signals include both direct and indirect interactions. This work introduces a regression model that separates these effects to identify direct communication between regions and map effective brain connectivity.
-      </p>
-      <ul>
-        <li>Paper: Chan, C. H. M., Cionca, A., Jedynak, M., Alemán-Gomez, Y., Spencer, A.P.C, Asadi, S., Jelescu, I., David, O., Vuillémoz, S., Hagmann, P. & Van De Ville, D. . In Preparation (2026).</li>
-      </ul>
-<!--     <div class="col-md-3 col-sm-12" style="background-color:transparent;">
-      <iframe src="https://player.vimeo.com/video/455888052?autoplay=1&amp;loop=1&amp;autopause=0&amp;muted=1&amp;quality=240p&amp;background=1" height="182px" frameborder="0" allow="autoplay"></iframe>
-    </div> -->
+<article class="jumbotron">
+  <img class="figure" src="/images/research/twins-gcn.webp" alt="A signal pulse shifted along the nodes: the polynomial filter flattens it, the sum filter keeps its shape" loading="lazy">
+  <div class="card-text">
+    <p class="date">Sep 2026</p>
+    <h3>TwinS-GCN: Spectral Conjugate for Spectral Graph Convolutional Networks</h3>
+    <p class="meta">Chan, C. H. M., Petruso, F. &amp; Van De Ville, D. · arXiv preprint (2026)</p>
+    <p>Graph networks that aggregate over many hops tend to oversmooth. We split a directed shift operator into dissipative and non-dissipative parts using its spectral conjugate, which gives non-holomorphic filters that can move information over long distances without flattening it.</p>
+    <p class="links"><a href="https://arxiv.org/abs/2609.32940" target="_blank" rel="noopener">arXiv</a></p>
   </div>
-</div>
-</div>
+</article>
 
-<div class="jumbotron">
-  <div class="row align-items-end">
-    <div class="col-md-9 col-sm-12">
-      <h4>Statistical Testing on Directed Graphs by Surrogate Data Generation</h4>
-      <p>We introduce surrogate framework based on stationary process and give guiding examples and an application in which we compare performance of our framework with existing undirected graph surrogates
-	and show that graph phase randomized surrogates are more suitable to account for directionality. This framework is valuable in the study of network communication and with application to 
-	fields such as neuroimaging where biological priors dictate the directionality of graph edges
-      </p>
-      <ul>
-        <li>Paper: Chan, C. H. M., Cionca, A., & Van De Ville, D. . IEEE Transactions on Signal and Information Processing over Networks (2026).</li>
-      </ul>
-<!--     <div class="col-md-3 col-sm-12" style="background-color:transparent;">
-      <iframe src="https://player.vimeo.com/video/455888052?autoplay=1&amp;loop=1&amp;autopause=0&amp;muted=1&amp;quality=240p&amp;background=1" height="182px" frameborder="0" allow="autoplay"></iframe>
-    </div> -->
+<article class="jumbotron">
+  <img class="figure" src="/images/research/covariance-surrogates.webp" alt="Circular directed graph with irregular connections highlighted in red" loading="lazy">
+  <div class="card-text">
+    <p class="date">Aug 2026</p>
+    <h3>Graph Signal Surrogate Generation for Statistical Testing of Covariance Structure on Directed Graphs</h3>
+    <p class="meta">Chan, C. H. M., Cionca, A. &amp; Van De Ville, D. · 34th European Signal Processing Conference, EUSIPCO (2026)</p>
+    <p>We detect irregular node covariance on directed graphs, compare against schemes that symmetrize the graph, and measure how the level of asymmetry affects detection. We also test it on the Freeman EIES social network.</p>
+    <p class="links"><a href="https://arxiv.org/abs/2608.01766" target="_blank" rel="noopener">arXiv</a></p>
   </div>
-</div>
-</div>
+</article>
 
+<article class="jumbotron">
+  <img class="figure" src="/images/research/diffusion-advection.webp" alt="Directed graph of weather stations in southern France, with edges coloured by phase" loading="lazy">
+  <div class="card-text">
+    <p class="date">Jun 2026</p>
+    <h3>Graph Diffusion-Advection Operator for Directed Graph Signal Processing</h3>
+    <p class="meta">Chan, C. H. M., Cionca, A., Škultéty, V. &amp; Van De Ville, D. · Submitted to IEEE Transactions on Signal and Information Processing over Networks (2026)</p>
+    <p>The undirected graph Laplacian is linked to diffusion. We show that the directed Laplacian corresponds to diffusion-advection. This gives two new frequency orderings, from the modulus and argument of the eigenvalues, and two kernels: heat and transport.</p>
+    <p class="links"><a href="https://arxiv.org/abs/2606.16306" target="_blank" rel="noopener">arXiv</a></p>
+  </div>
+</article>
 
-<div class="jumbotron">
-  <div class="row align-items-end">
-    <div class="col-md-9 col-sm-12">
-      <h4>Graph Signal Surrogate Generation for Statistical Testing of Covariance Structure on Directed Graphs</h4>
-      <p>We demonstrate the feasibility of the scheme to detect irregular node covariance and benchmark our method against conventional schemes using the symmetrized graph. We also investigate how the level of asymmetry affects the detection performance, thus assessing the advantages of the presented approach. Finally, we show results for a real-world graph extracted from the Freeman EIES social network dataset.
-      </p>
-      <ul>
-        <li>Paper: Chan, C. H. M., Cionca, A., & Van De Ville, D. . (2026) 34th European Signal Processing Conference (EUSIPCO). IEEE..</li>
-      </ul>
-<!--     <div class="col-md-3 col-sm-12" style="background-color:transparent;">
-      <iframe src="https://player.vimeo.com/video/455888052?autoplay=1&amp;loop=1&amp;autopause=0&amp;muted=1&amp;quality=240p&amp;background=1" height="182px" frameborder="0" allow="autoplay"></iframe>
-    </div> -->
+<article class="jumbotron">
+  <img class="figure" src="/images/research/wiener-filter.webp" alt="Directed graph of US states with nodes coloured by temperature" loading="lazy">
+  <div class="card-text">
+    <p class="date">Jun 2026</p>
+    <h3>Optimal Wiener-Filter Solutions for Denoising of Graph Signals on Directed Graphs</h3>
+    <p class="meta">Chan, C. H. M., Cionca, A. &amp; Van De Ville, D. · Graph Signal Processing Workshop (2026)</p>
+    <p>A Wiener filter for signals on directed graphs, with optimal solutions for correlated and uncorrelated noise and a proof of concept on a temperature graph.</p>
+    <p class="links"><a href="https://arxiv.org/abs/2606.07876" target="_blank" rel="noopener">arXiv</a></p>
   </div>
-</div>
-</div>
+</article>
 
-<div class="jumbotron">
-<!--   <div class="row align-items-end"> -->
-    <div class="col-md-9 col-sm-12">
-      <h4>Graph Hilbert Transform</h4>
-      <p> We propose a generalization of the Hilbert transform interpreted over the newfound cycle cover, which re-establishes intuitions from traditional Hilbert transform, equivalent to the generalized Hilbert transform on a single cycle. 
-	      This generalization leads to a number of simple and elegant recipes to effectively exploit the phase information of graph signals provided by the graph Fourier transform. 
-	      The feasibility of the approach is demonstrated on several examples.</p>
-      <ul>
-        <li>Paper: Chan, C. H. M., Cionca, A., & Van De Ville, D. (2025). Hilbert Transform on Graphs: Let There Be Phase. IEEE Signal Processing Letters.</li>
-      </ul>
-<!--     <div class="col-md-3 col-sm-12" style="background-color:transparent;">
-      <iframe src="https://player.vimeo.com/video/455888052?autoplay=1&amp;loop=1&amp;autopause=0&amp;muted=1&amp;quality=240p&amp;background=1" height="182px" frameborder="0" allow="autoplay"></iframe>
-    </div> -->
-<!--   </div> -->
-</div>
-</div>
+<article class="jumbotron">
+  <img class="figure" src="/images/research/surrogates.webp" alt="Weather-station graph of Brittany, with nodes coloured by number of statistically significant days" loading="lazy">
+  <div class="card-text">
+    <p class="date">May 2026</p>
+    <h3>Statistical Testing on Directed Graphs by Surrogate Data Generation</h3>
+    <p class="meta">Chan, C. H. M., Cionca, A. &amp; Van De Ville, D. · IEEE Transactions on Signal and Information Processing over Networks (2026)</p>
+    <p>A surrogate-data framework for directed graphs, based on stationary processes. Compared with undirected surrogates, graph phase-randomized surrogates account better for directionality, which matters in fields such as neuroimaging.</p>
+    <p class="links"><a href="https://doi.org/10.1109/TSIPN.2026.3717613" target="_blank" rel="noopener">Paper</a> <a href="https://arxiv.org/abs/2606.00758" target="_blank" rel="noopener">arXiv</a></p>
+  </div>
+</article>
 
-<div class="jumbotron">
-  <div class="row align-items-end">
-    <div class="col-md-9 col-sm-12">
-      <h4>Community detection for directed networks revisited using bimodularity</h4>
-      <p>Here, we leverage recent work on community detection for directed graphs and propose a community-driven signal processing approach.
-      </p>
-      <ul>
-        <li>Paper: Cionca, A., Chan, C. H. M., & Van De Ville, D. Community detection for directed networks revisited using bimodularity. Proceedings of the National Academy of Sciences (2025).</li>
-      </ul>
-<!--     <div class="col-md-3 col-sm-12" style="background-color:transparent;">
-      <iframe src="https://player.vimeo.com/video/455888052?autoplay=1&amp;loop=1&amp;autopause=0&amp;muted=1&amp;quality=240p&amp;background=1" height="182px" frameborder="0" allow="autoplay"></iframe>
-    </div> -->
+<article class="jumbotron">
+  <div class="figure figure-icon" aria-hidden="true"><i class="fa fa-brain"></i></div>
+  <div class="card-text">
+    <p class="date">Feb 2026</p>
+    <h3>Directed Brain Connectomics Revealed by Bicommunity Structure</h3>
+    <p class="meta">Cionca, A., Chan, C. H. M., Saviola, F., et al. &amp; Van De Ville, D. · Science Advances (2026)</p>
+    <p>We build a directed connectome that combines structure and function, then group its edges into sending and receiving communities. The main axis runs from sensory to association cortices, and invasive electrophysiology supports the result.</p>
+    <p class="links"><a href="https://doi.org/10.1126/sciadv.aef9614" target="_blank" rel="noopener">Paper</a></p>
   </div>
-</div>
-</div>
-	
-<div class="jumbotron">
-  <div class="row align-items-end">
-    <div class="col-md-9 col-sm-12">
-      <h4>Community-Driven Signal Processing On Directed Brain Graphs</h4>
-      <p>Here, we leverage recent work on community detection for directed graphs and propose a community-driven signal processing approach.
-      </p>
-      <ul>
-        <li>Paper: Cionca, A.*, Chan, C. H. M.*, Preti, M. G., Jedynak, M., Gomez, Y. A., David, O., Hagmann, P. & Van De Ville, D. . *co-first author. Community-Driven Signal Processing On Directed Brain Graphs (2025) 33rd European Signal Processing Conference (EUSIPCO). IEEE.</li>
-      </ul>
-<!--     <div class="col-md-3 col-sm-12" style="background-color:transparent;">
-      <iframe src="https://player.vimeo.com/video/455888052?autoplay=1&amp;loop=1&amp;autopause=0&amp;muted=1&amp;quality=240p&amp;background=1" height="182px" frameborder="0" allow="autoplay"></iframe>
-    </div> -->
+</article>
+
+<article class="jumbotron">
+  <img class="figure" src="/images/research/emotion-gradients.webp" alt="Brain maps of three functional gradients at rest and during films" loading="lazy">
+  <div class="card-text">
+    <p class="date">Feb 2026</p>
+    <h3>Individual Differences of Cortical and Subcortical Emotion-Informed Functional Gradients</h3>
+    <p class="meta">Chan, C. H. M., Vilaclara, L., Vuilleumier, P., Van De Ville, D. &amp; Morgenroth, E. · Human Brain Mapping (2026)</p>
+    <p>We use functional gradients to study how individual differences, in particular state anxiety and openness, relate to brain activity while people watch emotional film scenes.</p>
+    <p class="links"><a href="https://doi.org/10.1002/hbm.70617" target="_blank" rel="noopener">Paper</a></p>
   </div>
-</div>
-</div>
-	
-<div class="jumbotron">
-  <div class="row align-items-end">
-    <div class="col-md-9 col-sm-12">
-      <h4>Encoding and Decoding brain activity while watching movies</h4>
-      <p>We propose an end-to-end deep neural encoder-decoder model to encode and decode brain activity in response to naturalistic stimuli using functional magnetic resonance imaging (fMRI) data.
-      </p>
-      <ul>
-        <li>Paper: David, F.*, Chan, C. H. M.*, Morgenroth, E., Vuilleumier, P., & Van De Ville, D. . *co-first author. Deep Neural Encoder-Decoder Model to Relate fMRI Brain Activity with Naturalistic Stimuli (2025) 47th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC). IEEE.</li>
-      </ul>
-<!--     <div class="col-md-3 col-sm-12" style="background-color:transparent;">
-      <iframe src="https://player.vimeo.com/video/455888052?autoplay=1&amp;loop=1&amp;autopause=0&amp;muted=1&amp;quality=240p&amp;background=1" height="182px" frameborder="0" allow="autoplay"></iframe>
-    </div> -->
+</article>
+
+<article class="jumbotron">
+  <div class="figure figure-icon" aria-hidden="true"><i class="fa fa-diagram-project"></i></div>
+  <div class="card-text">
+    <p class="date">Sep 2025</p>
+    <h3>Community-Driven Signal Processing on Directed Brain Graphs</h3>
+    <p class="meta">Cionca, A.*, Chan, C. H. M.*, Preti, M. G., Jedynak, M., Alemán-Gómez, Y., David, O., Hagmann, P. &amp; Van De Ville, D. · 33rd European Signal Processing Conference, EUSIPCO (2025) · *co-first authors</p>
+    <p>We leverage recent work on community detection for directed graphs and propose a community-driven signal processing approach.</p>
+    <p class="links"><a href="https://doi.org/10.23919/EUSIPCO63237.2025.11226122" target="_blank" rel="noopener">Paper</a></p>
   </div>
-</div>
-</div>
-	
-<div class="jumbotron">
-  <div class="row align-items-end">
-    <div class="col-md-9 col-sm-12">
-	<h4>Emotion-Informed Brain Functional Gradients </h4>
-  	<p>In this work we study the relation between individual differences, in particular, the state anxiety and the openness scores, and brain activity during the processing of various emotional scenes in films, through functional gradients.
-      <ul>
-        <li>Paper: Chan, C. H. M., Vilaclara, L., Vuilleumier, P., Van De Ville, D., & Morgenroth, E. . Individual differences of cortical and subcortical emotion-informed
-functional gradient. Human Brain Mapping (2026)</li>
-      </ul>
-</div>
-</div>
-</div>
-		
-<div class="jumbotron">
-  <div class="row align-items-end">
-    <div class="col-md-9 col-sm-12">
-	<h4>Digital, Analog, or Hybrid: Comparing Strategies to Support Self-Reflection </h4>
-	  <p>Our objective was to build an better understanding of design paradigms’ role in introspection. Through formative itera- tions, informed by Self-Determination Theory (SDT), 
-		we designed and developed diferent tool formulations (Analogue, Digital, and Hybrid) for comparison.
-      <ul>
-        <li>Paper: Arnera, J., Chan, C. H. M., & Cherubini, M. . Digital, Analog, or Hybrid: Comparing Strategies to Support Self-Reflection. Proceedings of the 2024 ACM Designing Interactive Systems Conference</li>
-      </ul>
+</article>
+
+<article class="jumbotron">
+  <img class="figure" src="/images/research/fmri-movies.webp" alt="Brain slices marking the regions that contribute most to movie-frame decoding" loading="lazy">
+  <div class="card-text">
+    <p class="date">Jul 2025</p>
+    <h3>Deep Neural Encoder-Decoder Model to Relate fMRI Brain Activity with Naturalistic Stimuli</h3>
+    <p class="meta">David, F.*, Chan, C. H. M.*, Morgenroth, E., Vuilleumier, P. &amp; Van De Ville, D. · 47th Annual International Conference of the IEEE EMBS, EMBC (2025) · *co-first authors</p>
+    <p>An end-to-end deep encoder-decoder model that encodes and decodes brain activity in response to movies, using functional magnetic resonance imaging (fMRI) data.</p>
+    <p class="links"><a href="https://doi.org/10.1109/EMBC58623.2025.11254034" target="_blank" rel="noopener">Paper</a> <a href="https://arxiv.org/abs/2507.12009" target="_blank" rel="noopener">arXiv</a></p>
   </div>
-</div>
-</div>
-	      
-<div class="jumbotron">
-  <div class="row align-items-end">
-    <div class="col-md-9 col-sm-12">
-<h4>A convolutional neural network segments yeast microscopy images with high accuracy</h4>
-  <p>We present a convolutional neural network (CNN) named YeaZ, the underlying training set of high-quality segmented yeast images (>10 000 cells) including mutants, 
-	stressed cells, and time courses, as well as a graphical user interface and a web application (www.quantsysbio.com/data-and-software) to efficiently employ, test, and expand the system
-      <ul>
-        <li>Paper: Dietler, N., Minder, M. ..., Chan, C. H. M., ... & Rahi, S. J. . A convolutional neural network segments yeast microscopy images with high accuracy. Nature communications (2020) </li>
-      </ul>
+</article>
+
+<article class="jumbotron">
+  <img class="figure" src="/images/research/bimodularity.webp" alt="Four bicommunities of a synthetic network, with sending nodes in red and receiving nodes in blue" loading="lazy">
+  <div class="card-text">
+    <p class="date">Feb 2025</p>
+    <h3>Community Detection for Directed Networks Revisited Using Bimodularity</h3>
+    <p class="meta">Cionca, A., Chan, C. H. M. &amp; Van De Ville, D. · Proceedings of the National Academy of Sciences (2025)</p>
+    <p>We define a directed community as a mapping between a sending and a receiving group, and optimize the resulting bimodularity with a singular value decomposition. On the <em>C. elegans</em> wiring diagram it reveals feedforward loops of the head and body motion systems.</p>
+    <p class="links"><a href="https://doi.org/10.1073/pnas.2500571122" target="_blank" rel="noopener">Paper</a> <a href="https://arxiv.org/abs/2502.04777" target="_blank" rel="noopener">arXiv</a> <a href="https://github.com/MIPLabCH/Bimodularity" target="_blank" rel="noopener">Code</a></p>
   </div>
+</article>
+
+<article class="jumbotron">
+  <img class="figure" src="/images/research/graph-hilbert.webp" alt="A signal on the Manhattan street network (left) and its graph Hilbert transform (right)" loading="lazy">
+  <div class="card-text">
+    <p class="date">Dec 2024</p>
+    <h3>Hilbert Transform on Graphs: Let There Be Phase</h3>
+    <p class="meta">Chan, C. H. M., Cionca, A. &amp; Van De Ville, D. · IEEE Signal Processing Letters (2025)</p>
+    <p>We generalize the Hilbert transform to graphs through a cycle cover, which recovers the usual intuitions and matches the classical transform on a single cycle. It gives simple ways to use the phase provided by the graph Fourier transform.</p>
+    <p class="links"><a href="https://doi.org/10.1109/LSP.2025.3560170" target="_blank" rel="noopener">Paper</a> <a href="https://arxiv.org/abs/2412.18501" target="_blank" rel="noopener">arXiv</a></p>
+  </div>
+</article>
+
+<article class="jumbotron">
+  <div class="figure figure-icon" aria-hidden="true"><i class="fa fa-pen-to-square"></i></div>
+  <div class="card-text">
+    <p class="date">Jul 2024</p>
+    <h3>Digital, Analog, or Hybrid: Comparing Strategies to Support Self-Reflection</h3>
+    <p class="meta">Arnera, J., Chan, C. H. M. &amp; Cherubini, M. · ACM Designing Interactive Systems Conference, DIS (2024)</p>
+    <p>To understand how design paradigms support introspection, we designed and compared analogue, digital and hybrid tools through iterations informed by Self-Determination Theory.</p>
+    <p class="links"><a href="https://doi.org/10.1145/3643834.3661558" target="_blank" rel="noopener">Paper</a></p>
+  </div>
+</article>
+
+<article class="jumbotron">
+  <img class="figure" src="/images/research/yeaz.webp" alt="Two steps of yeast cell segmentation, with each cell in its own colour" loading="lazy">
+  <div class="card-text">
+    <p class="date">May 2020</p>
+    <h3>A Convolutional Neural Network Segments Yeast Microscopy Images with High Accuracy</h3>
+    <p class="meta">Dietler, N., Minder, M., et al., Chan, C. H. M., et al. &amp; Rahi, S. J. · Nature Communications (2020)</p>
+    <p>YeaZ is a convolutional neural network for segmenting yeast images. It comes with a training set of more than 10,000 cells, including mutants, stressed cells and time courses, plus a graphical interface and a web application.</p>
+    <p class="links"><a href="https://doi.org/10.1038/s41467-020-19557-4" target="_blank" rel="noopener">Paper</a></p>
+  </div>
+</article>
 </div>
-</div>
+<p class="meta">Figures are adapted from the linked papers, shared under CC BY 4.0 or CC BY-SA 4.0.</p>
+</main>
 
     <br/>
 <section id="footer">

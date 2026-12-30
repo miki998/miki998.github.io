@@ -5,7 +5,7 @@
  * Copyright 2011-2021 Twitter, Inc.
  * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)
  */
-@import url("https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600&display=swap");
 :root {
   --bs-blue: #0d6efd;
   --bs-indigo: #6610f2;
@@ -10148,7 +10148,7 @@ textarea.form-control-lg {
   --breakpoint-md: 768px;
   --breakpoint-lg: 992px;
   --breakpoint-xl: 1200px;
-  --font-family-sans-serif: "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  --font-family-sans-serif: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
   --font-family-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 }
 
@@ -10171,7 +10171,7 @@ article, aside, figcaption, figure, footer, header, hgroup, main, nav, section {
 
 body {
   margin: 0;
-  font-family: "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
   font-size: 1rem;
   font-weight: 400;
   line-height: 1.5;
@@ -16265,7 +16265,7 @@ a.close.disabled {
   z-index: 1070;
   display: block;
   margin: 0;
-  font-family: "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
   font-style: normal;
   font-weight: 400;
   line-height: 1.5;
@@ -16378,7 +16378,7 @@ a.close.disabled {
   z-index: 1060;
   display: block;
   max-width: 276px;
-  font-family: "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
   font-style: normal;
   font-weight: 400;
   line-height: 1.5;
@@ -20578,7 +20578,7 @@ a.text-dark:hover, a.text-dark:focus {
 }
 
 img {
-  border-radius: 5%;
+  border-radius: 8px;
 }
 
 a {
@@ -20611,15 +20611,17 @@ body {
 }
 
 .container-fluid, .container-sm, .container-md, .container-lg, .container-xl, .container-xxl {
-  max-width: 800px;
+  max-width: 1600px;
+  padding-left: clamp(16px, 4vw, 64px);
+  padding-right: clamp(16px, 4vw, 64px);
 }
 
 .container-footer {
   margin-right: auto;
   margin-left: auto;
-  max-width: 800px;
-  padding-left: 20px;
-  padding-right: 20px;
+  max-width: 1600px;
+  padding-left: clamp(16px, 4vw, 64px);
+  padding-right: clamp(16px, 4vw, 64px);
 }
 
 .well-collapse {
@@ -20876,5 +20878,101 @@ body {
   font-size: 1rem;
   border-radius: 0px;
 }
+
+/* ---------- Site layout and type ---------- */
+body {
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: #cbc8c2;
+}
+
+h1, h2, h3 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 600;
+  color: #f0ece4;
+}
+
+h1 { font-size: clamp(2.2rem, 4vw, 3.2rem); }
+h2 { font-size: clamp(1.6rem, 2.4vw, 2.1rem); }
+h3 { font-size: 1.3rem; line-height: 1.3; }
+
+.navbar {
+  padding-left: 0;
+  padding-right: 0;
+  border-bottom: 1px solid #3a3d3e;
+}
+
+/* Bootstrap drops this padding on phones, which pushes the menu to the screen edge */
+.navbar > .container-fluid {
+  padding-left: clamp(16px, 4vw, 64px);
+  padding-right: clamp(16px, 4vw, 64px);
+}
+
+.lead, .prose { max-width: 70ch; }
+.lead { font-weight: 400; }
+
+.portrait {
+  width: 100%;
+  max-width: 340px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 50% 75%;
+}
+
+/* As many equal columns as fit: 1 on phones, 2 on laptops, 3 on wide screens */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--card-min, 440px)), 1fr));
+  gap: 24px;
+  margin: 24px 0 48px;
+}
+
+.cards .jumbotron {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #34383a;
+  border-radius: 12px;
+}
+
+.card-text { padding: 20px 24px 8px; }
+.date { margin-bottom: 4px; font-size: 0.95rem; font-weight: 600; color: #c0995e; }
+.meta { font-size: 0.95rem; color: #a5a19a; }
+
+/* Thumbnails are cropped to 16:9 on white, so they fill the box */
+.figure {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #fff;
+  border-radius: 0;
+}
+
+.figure-icon {
+  display: grid;
+  place-items: center;
+  font-size: 4rem;
+  color: #c0995e;
+}
+
+.links { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.links a {
+  padding: 5px 14px;
+  border: 1px solid #6b5a3e;
+  border-radius: 999px;
+}
+
+.links a:hover {
+  background: #c0995e;
+  color: #1f2020;
+  text-decoration: none;
+}
+
+.timeline { list-style: none; padding: 0; }
+.timeline li { margin-bottom: 14px; }
+.timeline span { display: block; font-size: 0.95rem; color: #a5a19a; }
 
 /*# sourceMappingURL=main.css.map */
