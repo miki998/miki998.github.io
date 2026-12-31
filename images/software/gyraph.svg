@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="GyRAPH">
+<g transform="translate(178 270) scale(.8)" fill="none" stroke="#1f2a33" stroke-linecap="round" stroke-linejoin="round">
+<!-- G drawn as a directed graph -->
+<path stroke-width="10" d="M68.9 -57.9A90 90 0 1 0 90 0H8"/>
+<g stroke="none">
+<path fill="#1f2a33" transform="translate(27.8 -85.6) rotate(-162)" d="M15 0L-11 15V-15Z"/>
+<path fill="#1f2a33" transform="translate(-64.7 -62.5) rotate(-226)" d="M15 0L-11 15V-15Z"/>
+<path fill="#1f2a33" transform="translate(-84.6 30.8) rotate(-290)" d="M15 0L-11 15V-15Z"/>
+<path fill="#1f2a33" transform="translate(-9.4 89.5) rotate(-354)" d="M15 0L-11 15V-15Z"/>
+<path fill="#1f2a33" transform="translate(76.3 47.7) rotate(-418)" d="M15 0L-11 15V-15Z"/>
+<path fill="#1f2a33" transform="translate(47.0 0.0) rotate(180)" d="M15 0L-11 15V-15Z"/>
+<circle cx="68.9" cy="-57.9" r="17" fill="#3b6fb6"/>
+<circle cx="-21.8" cy="-87.3" r="17" fill="#2a8fa0"/>
+<circle cx="-88.0" cy="-18.7" r="17" fill="#2f9e78"/>
+<circle cx="-55.4" cy="70.9" r="17" fill="#c9a13b"/>
+<circle cx="39.5" cy="80.9" r="17" fill="#e0823d"/>
+<circle cx="90.0" cy="0.0" r="17" fill="#d9534f"/>
+<circle cx="8.0" cy="0.0" r="17" fill="#1f2a33"/>
+</g>
+<path stroke-width="22" d="M140-35L190 80M236-35L172 125M285 80V-80H335a42 42 0 0 1 0 84H285M333 4L382 80M428 80L493-80L558 80M449 28H537M606 80V-80H658a46 46 0 0 1 0 92H606M748-80V80M848-80V80M748 0H848"/>
+</g>
+</svg>
